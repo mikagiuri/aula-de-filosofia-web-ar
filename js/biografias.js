@@ -486,6 +486,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -733,6 +734,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -987,6 +989,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-helenismo",
    "fil-montaigne-ensayos"
   ]
@@ -1014,6 +1017,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5"
   ]
  },
@@ -1039,6 +1043,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5",
    "fil-helenismo"
   ]
@@ -1699,6 +1704,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-grandes-preguntas"
   ]
  },
@@ -1853,7 +1859,7 @@ const BIOGRAFIAS = {
   "place": "بيزا (إيطاليا)",
   "role": "فيزيائي وفلكي",
   "idea": "الطبيعة مكتوبة بلغة الرياضيات، والتجربة المضبوطة والقياس وحدهما يتيحان معرفة قوانينها، وليس سلطة أرسطو.",
-  "bio": "<p>وُلد غاليليو غاليلي في بيزا وكان أستاذ رياضيات في بيزا وبادوفا. في سنة 1609 حسّن التلسكوب ووجّهه إلى السماء: فرصد جبال القمر وأقمار المشتري وأطوار الزهرة. وكانت هذه المشاهدات تدعم نظام كوبرنيكوس. وفي سنة 1633 أدانته محاكم التفتيش وأجبرته على التراجع، وقضى آخر سنواته تحت الإقامة الجبرية قرب فلورنسا.</p>\n<p>يرد غاليليو في هذا الموقع باعتباره شخصية أساسية في <strong>الثورة العلمية</strong>. جعل <strong>التجريب</strong> و<strong>الرياضنة</strong> (إخضاع الظواهر للرياضيات) أساس العلم، وانطلاقًا من عمله تبلور <strong>المنهج الفرضي الاستنباطي</strong>: صياغة فرضيات، واستنتاج نتائجها، ثم التحقق منها. وقد هدمت فيزياؤه الآلية والكمية فيزياء أرسطو وطرحت الحاجة إلى فلسفة جديدة، مثل فلسفة ديكارت.</p>",
+  "bio": "<p>وُلد غاليليو غاليلي في بيزا وكان أستاذ رياضيات في بيزا وبادوفا. في سنة 1609 حسّن التلسكوب ووجّهه إلى السماء: فرصد جبال القمر وأقمار المشتري، وفي أواخر سنة 1610 أطوار الزهرة. وكانت هذه المشاهدات تدعم نظام كوبرنيكوس. وفي سنة 1633 أدانته محاكم التفتيش وأجبرته على التراجع، وقضى آخر سنواته تحت الإقامة الجبرية قرب فلورنسا.</p>\n<p>يرد غاليليو في هذا الموقع باعتباره شخصية أساسية في <strong>الثورة العلمية</strong>. جعل <strong>التجريب</strong> و<strong>الرياضنة</strong> (إخضاع الظواهر للرياضيات) أساس العلم، وانطلاقًا من عمله تبلور <strong>المنهج الفرضي الاستنباطي</strong>: صياغة فرضيات، واستنتاج نتائجها، ثم التحقق منها. وقد هدمت فيزياؤه الآلية والكمية فيزياء أرسطو وطرحت الحاجة إلى فلسفة جديدة، مثل فلسفة ديكارت.</p>",
   "obras": [
    "الرسول النجمي (1610)",
    "حوار حول النظامين الرئيسيين للعالم (1632)",
@@ -2043,6 +2049,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2128,6 +2135,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2392,6 +2401,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -2574,6 +2584,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
@@ -2735,7 +2746,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "herder": {
@@ -3128,6 +3140,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t3"
   ]
  },
@@ -3153,6 +3166,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t6"
   ]
  },
@@ -3229,6 +3243,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-t4"
   ]
@@ -3308,6 +3323,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -3335,6 +3351,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-marxismos"
   ]
  },
@@ -3384,7 +3401,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "venn": {
@@ -3851,6 +3869,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ciencias",
    "fil-t3"
   ]
  },
@@ -4410,6 +4429,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-marxismos"

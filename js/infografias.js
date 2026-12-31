@@ -1401,7 +1401,7 @@ const INFOGRAFIAS = {
   "label": "الحواس والعقل",
   "accent": "#35c0c9",
   "burstInk": "#04232a",
-  "title": "¿CÓMO<br><em>CONOCEMOS?</em>",
+  "title": "كيف<br><em>نعرف؟</em>",
   "kicker": "الفلسفة · السنة الأولى باكالوريا · الموضوع 3",
   "subtitle": "مصادر المعرفة",
   "tagline": "الحواس أم العقل؟",
